@@ -1,4 +1,0 @@
-# ipv4_route_table_client.txt
-#
-# SubnetAddr      SubnetMask      Iface    Gateway
-0.0.0.0           0.0.0.0         eth1     SET_PHY_CONN_ROUTER
